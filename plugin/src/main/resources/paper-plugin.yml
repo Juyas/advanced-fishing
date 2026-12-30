@@ -1,0 +1,15 @@
+main: de.juyas.advancedfishing.AdvancedFishingPlugin
+name: AdvancedFishing
+version: '${project.version}'
+api-version: '26.3'
+author: Juyas
+bootstrapper: de.juyas.advancedfishing.AdvancedFishingBootstrap
+permissions:
+  fishing.admin:
+    default: op
+dependencies:
+  server:
+    WorldGuard:
+      load: BEFORE
+      required: false
+      join-classpath: true
