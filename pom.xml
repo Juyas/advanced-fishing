@@ -27,9 +27,10 @@
     <changelist>-SNAPSHOT</changelist>
     <java.api.version>25</java.api.version>
     <maven.compiler.release>${java.api.version}</maven.compiler.release>
+    <lombok.version>1.18.48</lombok.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    <paper-api.version>26.3.build.273-stable</paper-api.version>
+    <paper-api.version>26.4.1.build.94-beta</paper-api.version>
   </properties>
 
   <repositories>
@@ -53,8 +54,26 @@
     <dependency>
       <groupId>org.projectlombok</groupId>
       <artifactId>lombok</artifactId>
-      <version>1.18.48</version>
+      <version>${lombok.version}</version>
       <scope>provided</scope>
     </dependency>
   </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <configuration>
+          <annotationProcessorPaths combine.children="append">
+            <path>
+              <groupId>org.projectlombok</groupId>
+              <artifactId>lombok</artifactId>
+              <version>${lombok.version}</version>
+            </path>
+          </annotationProcessorPaths>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
 </project>

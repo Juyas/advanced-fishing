@@ -1,0 +1,13 @@
+name: AdvancedFishing
+version: '${project.version}'
+main: de.juyas.advancedfishing.AdvancedFishingPlugin
+api-version: '26.3'
+author: Juyas
+softdepend:
+  - WorldGuard
+commands:
+  fish:
+    aliases: 'fishing'
+permissions:
+  fishing.admin:
+    default: op
