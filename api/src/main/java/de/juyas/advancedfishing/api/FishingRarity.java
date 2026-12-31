@@ -1,12 +1,13 @@
 package de.juyas.advancedfishing.api;
 
+import net.kyori.adventure.key.Keyed;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.Style;
 
 /**
  * Represents a rarity for fishing items.
  */
-public interface FishingRarity {
+public interface FishingRarity extends Keyed {
 
     /**
      * Returns the ordinal value of the rarity.

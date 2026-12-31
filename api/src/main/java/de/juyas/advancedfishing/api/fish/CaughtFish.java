@@ -2,6 +2,10 @@ package de.juyas.advancedfishing.api.fish;
 
 import de.juyas.advancedfishing.api.FishingEnvironment;
 import de.juyas.advancedfishing.api.FishingItem;
+import de.juyas.advancedfishing.api.FishingRarity;
+import de.juyas.advancedfishing.api.RarityAssigned;
+import net.kyori.adventure.key.Key;
+import net.kyori.adventure.key.Keyed;
 import org.bukkit.entity.Player;
 
 import java.util.Optional;
@@ -9,7 +13,17 @@ import java.util.Optional;
 /**
  * Represents a caught fish.
  */
-public interface CaughtFish extends FishingItem {
+public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
+
+    @Override
+    default Key key() {
+        return config().key();
+    }
+
+    @Override
+    default FishingRarity rarity() {
+        return config().rarity();
+    }
 
     /**
      * Returns the configuration of the caught fish.
@@ -20,12 +34,12 @@ public interface CaughtFish extends FishingItem {
 
     /**
      * Returns the player who caught the fish.
-     * Delegates to {@link FishingItem#getOwner()}.
+     * Delegates to {@link FishingItem#owner()}.
      *
      * @return the player who caught the fish
      */
     default Optional<Player> caughtBy() {
-        return getOwner();
+        return owner();
     }
 
     /**
