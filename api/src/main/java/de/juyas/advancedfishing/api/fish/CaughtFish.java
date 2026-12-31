@@ -17,12 +17,12 @@ public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
 
     @Override
     default Key key() {
-        return config().key();
+        return species().key();
     }
 
     @Override
     default FishingRarity rarity() {
-        return config().rarity();
+        return species().rarity();
     }
 
     /**
@@ -30,7 +30,7 @@ public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
      *
      * @return the configuration of the caught fish
      */
-    ConfiguredFish config();
+    FishSpecies species();
 
     /**
      * Returns the UUID of the player who caught the fish.
@@ -70,6 +70,14 @@ public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
      * @return the length of the caught fish
      */
     double length();
+
+    /**
+     * Returns whether the caught fish is shiny.
+     * Shiny fishes are rare fish variants of the same species and have a higher value.
+     *
+     * @return whether the caught fish is shiny
+     */
+    boolean shiny();
 
     /**
      * Returns the scaling of the weight of the caught fish in relation to its base weight value.

@@ -1,5 +1,6 @@
 package de.juyas.advancedfishing.api.fish;
 
+import de.juyas.advancedfishing.api.ConfiguredCatchable;
 import de.juyas.advancedfishing.api.FishingEnvironment;
 import de.juyas.advancedfishing.api.ItemDescribed;
 import de.juyas.advancedfishing.api.RarityAssigned;
@@ -10,14 +11,14 @@ import java.util.Optional;
 /**
  * Represents a fish that can be caught.
  */
-public interface ConfiguredFish extends Keyed, RarityAssigned, ItemDescribed {
+public interface FishSpecies extends ConfiguredCatchable, ItemDescribed, Keyed, RarityAssigned {
 
     /**
      * Returns the type of the fish.
      *
      * @return the type of the fish
      */
-    FishType type();
+    FishFamily type();
 
     /**
      * Returns the base weight of the fish.
@@ -34,11 +35,12 @@ public interface ConfiguredFish extends Keyed, RarityAssigned, ItemDescribed {
     double baseLength();
 
     /**
-     * Returns the chance weight of the fish, used for determining the chance of catching it.
+     * Returns whether the fish is unique.
+     * Unique fishes can only be caught once or a limited number of times.
      *
-     * @return the chance weight of the fish
+     * @return whether the fish is unique
      */
-    int chanceWeight();
+    boolean unique();
 
     /**
      * Checks if the fish can be caught in the given environment.
