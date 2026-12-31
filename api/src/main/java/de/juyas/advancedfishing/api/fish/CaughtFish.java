@@ -1,0 +1,74 @@
+package de.juyas.advancedfishing.api.fish;
+
+import de.juyas.advancedfishing.api.FishingEnvironment;
+import de.juyas.advancedfishing.api.FishingItem;
+import org.bukkit.entity.Player;
+
+import java.util.Optional;
+
+/**
+ * Represents a caught fish.
+ */
+public interface CaughtFish extends FishingItem {
+
+    /**
+     * Returns the configuration of the caught fish.
+     *
+     * @return the configuration of the caught fish
+     */
+    ConfiguredFish config();
+
+    /**
+     * Returns the player who caught the fish.
+     * Delegates to {@link FishingItem#getOwner()}.
+     *
+     * @return the player who caught the fish
+     */
+    default Optional<Player> caughtBy() {
+        return getOwner();
+    }
+
+    /**
+     * Returns the environment in which the fish was caught.
+     *
+     * @return the environment in which the fish was caught
+     */
+    FishingEnvironment caughtIn();
+
+    /**
+     * Returns the timestamp at which the fish was caught.
+     * The time is recorded with e.g. {@link System#currentTimeMillis()}.
+     *
+     * @return the timestamp at which the fish was caught
+     */
+    long timeStamp();
+
+    /**
+     * Returns the weight of the caught fish.
+     *
+     * @return the weight of the caught fish
+     */
+    double weight();
+
+    /**
+     * Returns the length of the caught fish.
+     *
+     * @return the length of the caught fish
+     */
+    double length();
+
+    /**
+     * Returns the scaling of the weight of the caught fish in relation to its base weight value.
+     *
+     * @return the scaling of the weight
+     */
+    double weightScale();
+
+    /**
+     * Returns the scaling of the length of the caught fish in relation to its base length value.
+     *
+     * @return the scaling of the length
+     */
+    double lengthScale();
+
+}

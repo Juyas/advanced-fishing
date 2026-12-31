@@ -1,5 +1,7 @@
-package de.juyas.advancedfishing.api;
+package de.juyas.advancedfishing.api.rod;
 
+import de.juyas.advancedfishing.api.FishingConstants;
+import de.juyas.advancedfishing.api.FishingTranslation;
 import io.papermc.paper.registry.data.EnchantmentRegistryEntry;
 import lombok.Getter;
 import net.kyori.adventure.key.Key;
