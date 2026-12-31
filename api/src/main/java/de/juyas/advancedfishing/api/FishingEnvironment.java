@@ -1,8 +1,9 @@
 package de.juyas.advancedfishing.api;
 
 import io.papermc.paper.world.MoonPhase;
-import org.bukkit.Location;
+import org.bukkit.World;
 import org.bukkit.block.Biome;
+import org.bukkit.util.Vector;
 
 /**
  * Represents the environment for catching fish.
@@ -10,11 +11,18 @@ import org.bukkit.block.Biome;
 public interface FishingEnvironment {
 
     /**
-     * Returns the location where the fish was caught.
+     * Returns the location vector where the fish was caught.
      *
      * @return the location where the fish was caught
      */
-    Location location();
+    Vector location();
+
+    /**
+     * Returns the world where the fish was caught.
+     *
+     * @return the world where the fish was caught
+     */
+    World world();
 
     /**
      * Returns whether it is raining in the environment.
