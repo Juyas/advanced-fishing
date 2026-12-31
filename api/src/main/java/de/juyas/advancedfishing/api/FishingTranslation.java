@@ -1,5 +1,6 @@
 package de.juyas.advancedfishing.api;
 
+import de.juyas.advancedfishing.api.rod.FishingRodEnchantment;
 import net.kyori.adventure.key.Key;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.TranslatableComponent;

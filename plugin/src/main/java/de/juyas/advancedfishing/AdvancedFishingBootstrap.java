@@ -1,6 +1,6 @@
 package de.juyas.advancedfishing;
 
-import de.juyas.advancedfishing.api.FishingRodEnchantment;
+import de.juyas.advancedfishing.api.rod.FishingRodEnchantment;
 import io.papermc.paper.plugin.bootstrap.BootstrapContext;
 import io.papermc.paper.plugin.bootstrap.PluginBootstrap;
 import io.papermc.paper.plugin.bootstrap.PluginProviderContext;
