@@ -3,6 +3,7 @@ package de.juyas.advancedfishing.api;
 /**
  * Represents a catchable item that can be caught by fishing.
  */
+@FunctionalInterface
 public interface ConfiguredCatchable {
 
     /**

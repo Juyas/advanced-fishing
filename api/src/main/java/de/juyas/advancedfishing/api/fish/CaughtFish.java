@@ -2,28 +2,13 @@ package de.juyas.advancedfishing.api.fish;
 
 import de.juyas.advancedfishing.api.FishingEnvironment;
 import de.juyas.advancedfishing.api.FishingItem;
-import de.juyas.advancedfishing.api.FishingRarity;
 import de.juyas.advancedfishing.api.RarityAssigned;
-import net.kyori.adventure.key.Key;
 import net.kyori.adventure.key.Keyed;
-
-import java.util.Optional;
-import java.util.UUID;
 
 /**
  * Represents a caught fish.
  */
 public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
-
-    @Override
-    default Key key() {
-        return species().key();
-    }
-
-    @Override
-    default FishingRarity rarity() {
-        return species().rarity();
-    }
 
     /**
      * Returns the configuration of the caught fish.
@@ -31,16 +16,6 @@ public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
      * @return the configuration of the caught fish
      */
     FishSpecies species();
-
-    /**
-     * Returns the UUID of the player who caught the fish.
-     * Delegates to {@link FishingItem#owner()}.
-     *
-     * @return the UUID of the player who caught the fish
-     */
-    default Optional<UUID> caughtBy() {
-        return owner();
-    }
 
     /**
      * Returns the environment in which the fish was caught.
