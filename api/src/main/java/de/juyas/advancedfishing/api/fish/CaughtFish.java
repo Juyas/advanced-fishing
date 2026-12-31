@@ -6,9 +6,9 @@ import de.juyas.advancedfishing.api.FishingRarity;
 import de.juyas.advancedfishing.api.RarityAssigned;
 import net.kyori.adventure.key.Key;
 import net.kyori.adventure.key.Keyed;
-import org.bukkit.entity.Player;
 
 import java.util.Optional;
+import java.util.UUID;
 
 /**
  * Represents a caught fish.
@@ -33,12 +33,12 @@ public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
     ConfiguredFish config();
 
     /**
-     * Returns the player who caught the fish.
+     * Returns the UUID of the player who caught the fish.
      * Delegates to {@link FishingItem#owner()}.
      *
-     * @return the player who caught the fish
+     * @return the UUID of the player who caught the fish
      */
-    default Optional<Player> caughtBy() {
+    default Optional<UUID> caughtBy() {
         return owner();
     }
 
