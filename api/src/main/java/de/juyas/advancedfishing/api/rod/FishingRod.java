@@ -9,7 +9,7 @@ import java.util.Map;
 /**
  * Represents a custom fishing rod for advanced fishing.
  */
-public interface FishingRod extends Keyed, FishingItem, RarityAssigned {
+public interface FishingRod extends FishingItem, Keyed, RarityAssigned {
 
     /**
      * Returns the enchantments of the fishing rod.

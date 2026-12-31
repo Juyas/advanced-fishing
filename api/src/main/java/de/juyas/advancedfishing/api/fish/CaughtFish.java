@@ -2,45 +2,20 @@ package de.juyas.advancedfishing.api.fish;
 
 import de.juyas.advancedfishing.api.FishingEnvironment;
 import de.juyas.advancedfishing.api.FishingItem;
-import de.juyas.advancedfishing.api.FishingRarity;
 import de.juyas.advancedfishing.api.RarityAssigned;
-import net.kyori.adventure.key.Key;
 import net.kyori.adventure.key.Keyed;
-import org.bukkit.entity.Player;
-
-import java.util.Optional;
 
 /**
  * Represents a caught fish.
  */
 public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
 
-    @Override
-    default Key key() {
-        return config().key();
-    }
-
-    @Override
-    default FishingRarity rarity() {
-        return config().rarity();
-    }
-
     /**
      * Returns the configuration of the caught fish.
      *
      * @return the configuration of the caught fish
      */
-    ConfiguredFish config();
-
-    /**
-     * Returns the player who caught the fish.
-     * Delegates to {@link FishingItem#owner()}.
-     *
-     * @return the player who caught the fish
-     */
-    default Optional<Player> caughtBy() {
-        return owner();
-    }
+    FishSpecies species();
 
     /**
      * Returns the environment in which the fish was caught.
@@ -70,6 +45,14 @@ public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
      * @return the length of the caught fish
      */
     double length();
+
+    /**
+     * Returns whether the caught fish is shiny.
+     * Shiny fishes are rare fish variants of the same species and have a higher value.
+     *
+     * @return whether the caught fish is shiny
+     */
+    boolean shiny();
 
     /**
      * Returns the scaling of the weight of the caught fish in relation to its base weight value.

@@ -6,6 +6,7 @@ import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.Optional;
+import java.util.UUID;
 
 /**
  * Represents a custom fishing item from this plugin.
@@ -27,6 +28,6 @@ public interface FishingItem extends ItemDescribed {
      *
      * @return the owner of the fishing item, or an empty optional if the owner is not set
      */
-    Optional<Player> owner();
+    Optional<UUID> owner();
 
 }

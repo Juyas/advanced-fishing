@@ -3,8 +3,8 @@ package de.juyas.advancedfishing.api.rod;
 import de.juyas.advancedfishing.api.FishingConstants;
 import de.juyas.advancedfishing.api.FishingTranslation;
 import io.papermc.paper.registry.data.EnchantmentRegistryEntry;
-import lombok.Getter;
 import net.kyori.adventure.key.Key;
+import net.kyori.adventure.key.Keyed;
 import net.kyori.adventure.text.Component;
 
 import java.util.EnumSet;
@@ -14,8 +14,7 @@ import java.util.function.Consumer;
 /**
  * Represents an enchantment that can be applied to fishing rods.
  */
-@Getter
-public enum FishingRodEnchantment {
+public enum FishingRodEnchantment implements Keyed {
 
     /**
      * Represents an enchantment that increases the chance to catch more treasures.
@@ -92,5 +91,19 @@ public enum FishingRodEnchantment {
      */
     public static Set<FishingRodEnchantment> getValues() {
         return VALUES;
+    }
+
+    @Override
+    public Key key() {
+        return identifier;
+    }
+
+    /**
+     * Returns the builder consumer for the enchantment registration.
+     *
+     * @return the builder consumer
+     */
+    public Consumer<EnchantmentRegistryEntry.Builder> getEnchantmentRegistrationConsumer() {
+        return builderConsumer;
     }
 }

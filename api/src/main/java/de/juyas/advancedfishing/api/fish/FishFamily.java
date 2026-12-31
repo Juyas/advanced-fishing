@@ -6,7 +6,7 @@ import org.bukkit.Material;
 /**
  * Represents a type of fishes.
  */
-public interface FishType extends ItemDescribed {
+public interface FishFamily extends ItemDescribed {
 
     /**
      * Returns the item of the fish type.

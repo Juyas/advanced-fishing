@@ -33,9 +33,9 @@ public final class AdvancedFishingBootstrap implements PluginBootstrap {
     }
 
     private void buildRodEnchantment(final FishingRodEnchantment rodEnchantment, final RegistryComposeEvent<Enchantment, EnchantmentRegistryEntry.Builder> event) {
-        event.registry().register(EnchantmentKeys.create(rodEnchantment.getIdentifier()), rodEnchantment.getBuilderConsumer().andThen(builder -> builder
-                .supportedItems(event.getOrCreateTag(ItemTypeTagKeys.ENCHANTABLE_FISHING))
-                .activeSlots(EquipmentSlotGroup.MAINHAND, EquipmentSlotGroup.OFFHAND)));
+        event.registry().register(EnchantmentKeys.create(rodEnchantment.key()), rodEnchantment.getEnchantmentRegistrationConsumer()
+                .andThen(builder -> builder.supportedItems(event.getOrCreateTag(ItemTypeTagKeys.ENCHANTABLE_FISHING))
+                        .activeSlots(EquipmentSlotGroup.MAINHAND, EquipmentSlotGroup.OFFHAND)));
     }
 
     @Override
