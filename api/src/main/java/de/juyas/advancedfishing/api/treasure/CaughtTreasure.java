@@ -9,4 +9,11 @@ import net.kyori.adventure.key.Keyed;
  */
 public interface CaughtTreasure extends FishingItem, Keyed, RarityAssigned {
 
+    /**
+     * Returns the amount of this treasure that has been caught at once.
+     *
+     * @return the amount of this treasure
+     */
+    int amount();
+
 }
