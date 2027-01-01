@@ -11,13 +11,6 @@ import net.kyori.adventure.key.Keyed;
 public interface CaughtFish extends FishingItem, Keyed, RarityAssigned {
 
     /**
-     * Returns the configuration of the caught fish.
-     *
-     * @return the configuration of the caught fish
-     */
-    FishSpecies species();
-
-    /**
      * Returns the environment in which the fish was caught.
      *
      * @return the environment in which the fish was caught
