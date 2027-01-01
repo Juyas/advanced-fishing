@@ -4,6 +4,7 @@ import de.juyas.advancedfishing.api.ConfiguredCatchable;
 import de.juyas.advancedfishing.api.FishingEnvironment;
 import de.juyas.advancedfishing.api.ItemDescribed;
 import de.juyas.advancedfishing.api.RarityAssigned;
+import net.kyori.adventure.key.Key;
 import net.kyori.adventure.key.Keyed;
 
 import java.util.Optional;
@@ -14,11 +15,11 @@ import java.util.Optional;
 public interface FishSpecies extends ConfiguredCatchable, ItemDescribed, Keyed, RarityAssigned {
 
     /**
-     * Returns the type of the fish.
+     * Returns the type key of the fish.
      *
-     * @return the type of the fish
+     * @return the type key of the fish
      */
-    FishFamily type();
+    Key type();
 
     /**
      * Returns the base weight of the fish.

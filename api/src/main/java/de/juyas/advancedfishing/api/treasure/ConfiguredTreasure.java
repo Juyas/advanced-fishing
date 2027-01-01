@@ -10,4 +10,12 @@ import net.kyori.adventure.key.Keyed;
  */
 public interface ConfiguredTreasure extends ConfiguredCatchable, ItemDescribed, Keyed, RarityAssigned {
 
+    /**
+     * Calculates the amount of this treasure that will be caught at once.
+     * Produces a random amount based on the configured amount range.
+     *
+     * @return an amount of this treasure
+     */
+    int calculateAmount();
+
 }
