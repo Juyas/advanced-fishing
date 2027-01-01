@@ -80,4 +80,11 @@ public interface FishingEnvironment {
      */
     int waterDepth();
 
+    /**
+     * Whether the environment is considered deep sea.
+     *
+     * @return true if the environment is deep sea, false otherwise
+     */
+    boolean isDeepSea();
+
 }
