@@ -1,9 +1,9 @@
 package de.juyas.advancedfishing.api.fish;
 
 import de.juyas.advancedfishing.api.ConfiguredCatchable;
-import de.juyas.advancedfishing.api.FishingEnvironment;
 import de.juyas.advancedfishing.api.ItemDescribed;
 import de.juyas.advancedfishing.api.RarityAssigned;
+import de.juyas.advancedfishing.api.environment.FishingEnvironment;
 import net.kyori.adventure.key.Key;
 import net.kyori.adventure.key.Keyed;
 
