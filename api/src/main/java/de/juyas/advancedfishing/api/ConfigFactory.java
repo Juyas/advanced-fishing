@@ -1,6 +1,7 @@
 package de.juyas.advancedfishing.api;
 
-import com.google.gson.Gson;
+import java.io.File;
+import java.util.Optional;
 
 /**
  * Factory for creating objects from JSON strings.
@@ -11,10 +12,12 @@ public interface ConfigFactory<T> {
     /**
      * Creates an object of type T from the given JSON string.
      *
-     * @param gson the Gson instance to use for deserialization
-     * @param json the JSON string to deserialize
-     * @return the deserialized object
+     * @param source  the source file
+     * @param content the data string to deserialize
+     * @return the deserialized object wrapped in an Optional
+     * or an empty Optional if the factory is not applicable to that content
+     * @throws AdvancedFishingException if an error occurs during deserialization
      */
-    T create(Gson gson, String json);
+    Optional<T> create(File source, String content) throws AdvancedFishingException;
 
 }
