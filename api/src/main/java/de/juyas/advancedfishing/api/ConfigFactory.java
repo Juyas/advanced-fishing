@@ -5,6 +5,8 @@ import java.util.Optional;
 
 /**
  * Factory for creating objects from JSON strings.
+ *
+ * @param <T> the type of the object to create
  */
 @FunctionalInterface
 public interface ConfigFactory<T> {

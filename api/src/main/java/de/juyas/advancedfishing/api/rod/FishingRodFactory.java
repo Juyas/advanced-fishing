@@ -7,5 +7,5 @@ import de.juyas.advancedfishing.api.ConfigFactory;
  */
 @FunctionalInterface
 public interface FishingRodFactory extends ConfigFactory<FishingRod> {
-    
+
 }

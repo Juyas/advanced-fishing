@@ -7,5 +7,5 @@ import de.juyas.advancedfishing.api.ConfigFactory;
  */
 @FunctionalInterface
 public interface TreasureChestFactory extends ConfigFactory<ConfiguredTreasureChest> {
-    
+
 }
