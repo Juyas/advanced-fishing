@@ -19,6 +19,6 @@ public interface TimeEnvironment {
      *
      * @return the time of day in the environment
      */
-    long gameTime();
+    int gameTime();
 
 }
