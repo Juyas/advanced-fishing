@@ -4,6 +4,7 @@ import de.juyas.advancedfishing.api.ConfiguredCatchable;
 import de.juyas.advancedfishing.api.ItemDescribed;
 import de.juyas.advancedfishing.api.RarityAssigned;
 import de.juyas.advancedfishing.api.environment.FishingEnvironment;
+import de.juyas.advancedfishing.api.environment.FishingEnvironmentRange;
 import net.kyori.adventure.key.Key;
 import net.kyori.adventure.key.Keyed;
 
@@ -44,12 +45,21 @@ public interface FishSpecies extends ConfiguredCatchable, ItemDescribed, Keyed, 
     boolean unique();
 
     /**
+     * Returns the fishing environment range the fish can be caught in.
+     *
+     * @return the fishing environment range the fish can be caught in
+     */
+    FishingEnvironmentRange environmentRange();
+
+    /**
      * Checks if the fish can be caught in the given environment.
      *
      * @param environment the environment to check
      * @return true if the fish can be caught, false otherwise
      */
-    boolean canCatch(FishingEnvironment environment);
+    default boolean canCatch(final FishingEnvironment environment) {
+        return environmentRange().matches(environment);
+    }
 
     /**
      * Attempts to catch the fish in the given environment.
