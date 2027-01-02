@@ -39,19 +39,19 @@ public enum FishingRodEnchantment implements Keyed {
     /**
      * Represents an enchantment that provides more detailed information based on the enchantment level.
      */
-    SKILLED_EYE(Key.key(FishingConstants.PLUGIN_NAMESPACE, "skilled_eye"),
+    SKILLED_EYE(FishingConstants.key("skilled_eye"),
             FishingTranslation.ENCHANT_SKILLED_EYE.getComponent("Skilled Eye"), 3, 1),
 
     /**
      * Represents an enchantment that provides special deep-sea fishes and changes the trash drops depending on water depth.
      */
-    DEEP_SEA_BLESSING(Key.key(FishingConstants.PLUGIN_NAMESPACE, "deep_sea_blessing"),
+    DEEP_SEA_BLESSING(FishingConstants.key("deep_sea_blessing"),
             FishingTranslation.ENCHANT_DEEP_SEA_BLESSING.getComponent("Blessing of the Deep Sea"), 3, 1),
 
     /**
      * Represents an enchantment that provides a chance to catch double the amount of fish (only fish) with a single catch.
      */
-    MASTER_FISHERMAN(Key.key(FishingConstants.PLUGIN_NAMESPACE, "master_fisherman"),
+    MASTER_FISHERMAN(FishingConstants.key("master_fisherman"),
             FishingTranslation.ENCHANT_MASTER_FISHERMAN.getComponent("Master Fisherman"), 1, 5);
 
     /**
