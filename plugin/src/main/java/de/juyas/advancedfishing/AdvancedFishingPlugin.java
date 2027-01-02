@@ -1,5 +1,6 @@
 package de.juyas.advancedfishing;
 
+import net.kyori.adventure.text.logger.slf4j.ComponentLogger;
 import org.bukkit.plugin.java.JavaPlugin;
 
 /**
@@ -8,15 +9,23 @@ import org.bukkit.plugin.java.JavaPlugin;
 public class AdvancedFishingPlugin extends JavaPlugin {
 
     /**
-     * Creates the plugin instance.
+     * The instance of the AdvancedFishing class.
      */
-    public AdvancedFishingPlugin() {
+    private final AdvancedFishing advancedFishing;
+
+    /**
+     * Creates the plugin instance.
+     *
+     * @param logger the logger instance
+     */
+    public AdvancedFishingPlugin(final ComponentLogger logger) {
         super();
+        this.advancedFishing = new AdvancedFishing(logger);
     }
 
     @Override
     public void onLoad() {
-        // Empty
+        this.advancedFishing.load();
     }
 
     @Override
