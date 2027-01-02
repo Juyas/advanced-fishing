@@ -4,7 +4,7 @@ import de.juyas.advancedfishing.api.ConfiguredCatchable;
 import de.juyas.advancedfishing.api.ItemDescribed;
 import de.juyas.advancedfishing.api.RarityAssigned;
 import de.juyas.advancedfishing.api.environment.FishingEnvironment;
-import de.juyas.advancedfishing.api.environment.FishingEnvironmentRange;
+import de.juyas.advancedfishing.api.environment.range.FishingEnvironmentRange;
 import net.kyori.adventure.key.Key;
 import net.kyori.adventure.key.Keyed;
 

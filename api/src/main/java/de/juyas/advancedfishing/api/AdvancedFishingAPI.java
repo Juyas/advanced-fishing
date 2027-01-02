@@ -138,4 +138,11 @@ public interface AdvancedFishingAPI {
      */
     Optional<UUID> getOwner(ItemStack itemStack);
 
+    /**
+     * Returns the fishing factories.
+     *
+     * @return the fishing factories
+     */
+    FishingFactories getFishingFactories();
+
 }
