@@ -62,7 +62,7 @@ public enum FishingTranslation implements Translatable {
      * @return the created {@link Key} instance
      */
     public Key getKey() {
-        return Key.key(FishingConstants.PLUGIN_NAMESPACE, this.key);
+        return FishingConstants.key(this.key);
     }
 
     /**
