@@ -130,4 +130,12 @@ public interface AdvancedFishingAPI {
      */
     Optional<FishingRod> getFishingRod(ItemStack itemStack);
 
+    /**
+     * Returns the owner of the given item stack.
+     *
+     * @param itemStack the item stack to get the owner for
+     * @return the owner of the given item stack, or an empty optional if no owner is found
+     */
+    Optional<UUID> getOwner(ItemStack itemStack);
+
 }
