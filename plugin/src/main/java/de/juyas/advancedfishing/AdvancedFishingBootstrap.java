@@ -40,7 +40,7 @@ public final class AdvancedFishingBootstrap implements PluginBootstrap {
 
     @Override
     public JavaPlugin createPlugin(final PluginProviderContext context) {
-        return new AdvancedFishingPlugin();
+        return new AdvancedFishingPlugin(context.getLogger());
     }
 
 }
