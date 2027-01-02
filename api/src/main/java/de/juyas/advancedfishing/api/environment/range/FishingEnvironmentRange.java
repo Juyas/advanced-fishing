@@ -1,6 +1,8 @@
-package de.juyas.advancedfishing.api.environment;
+package de.juyas.advancedfishing.api.environment.range;
 
 import de.juyas.advancedfishing.api.FlagConstraint;
+import de.juyas.advancedfishing.api.environment.FishingEnvironment;
+import de.juyas.advancedfishing.api.environment.NumberRange;
 
 /**
  * Represents a range of fishing environments.

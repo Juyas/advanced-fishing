@@ -1,5 +1,6 @@
-package de.juyas.advancedfishing.api.environment;
+package de.juyas.advancedfishing.api.environment.range;
 
+import de.juyas.advancedfishing.api.environment.LocationEnvironment;
 import org.bukkit.World;
 import org.bukkit.block.Biome;
 import org.bukkit.util.Vector;

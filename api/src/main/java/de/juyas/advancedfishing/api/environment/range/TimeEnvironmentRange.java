@@ -1,5 +1,7 @@
-package de.juyas.advancedfishing.api.environment;
+package de.juyas.advancedfishing.api.environment.range;
 
+import de.juyas.advancedfishing.api.environment.NumberRange;
+import de.juyas.advancedfishing.api.environment.TimeEnvironment;
 import io.papermc.paper.world.MoonPhase;
 
 import java.util.Set;
